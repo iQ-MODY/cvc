@@ -2,7 +2,7 @@
   "labs": [
     {
       "id": 1,
-      "title": "WORDLE — The Ultimate Word Guessing Game",
+      "title": "WORDLE Game",
       "subject": "Python Programming | Game Development",
       "language": "python",
       "description": "A complete five-letter Wordle game featuring six attempts, color-coded feedback, daily challenges, hints, game statistics, and an automated solver.",
